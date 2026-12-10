@@ -8,11 +8,11 @@ Commercial code is private. This repository shows the products I built, how they
 
 | Case | Product | Role | Stack |
 |---|---|---|---|
-| [Chativa](chativa/) | AI sales automation SaaS | Own product / fullstack | Nuxt, TypeScript, OpenAI, RAG, Qdrant, payments |
-| [Aidanisman](aidanisman/) | AI assistant for SMBs (Turkey) | Partner / fullstack | Nuxt 4, PostgreSQL, Qdrant, OpenAI, WhatsApp/Telegram/Instagram, Stripe |
-| [AI Nutri](ai-nutri/) | AI interpretation of lab tests | Own product / fullstack | Nuxt, TypeScript, AI, server processing |
-| [Wellkauf](wellkauf/) | International e-commerce | Frontend developer | Next.js, React, Vue 3, Nuxt 3, Stripe |
-| [PSystems](psystems/) | B2B platform (BMS) | Frontend developer | Vue 3, Nuxt, TypeScript, Pinia, Tailwind |
+| [Chativa](https://github.com/aidarmrzk/case-studies/tree/main/chativa) | AI sales automation SaaS | Own product / fullstack | Nuxt, TypeScript, OpenAI, RAG, Qdrant, payments |
+| [Aidanisman](https://github.com/aidarmrzk/case-studies/tree/main/aidanisman) | AI assistant for SMBs (Turkey) | Partner / fullstack | Nuxt 4, PostgreSQL, Qdrant, OpenAI, WhatsApp/Telegram/Instagram, Stripe |
+| [AI Nutri](https://github.com/aidarmrzk/case-studies/tree/main/ai-nutri) | AI interpretation of lab tests | Own product / fullstack | Nuxt, TypeScript, AI, server processing |
+| [Wellkauf](https://github.com/aidarmrzk/case-studies/tree/main/wellkauf) | International e-commerce | Frontend developer | Next.js, React, Vue 3, Nuxt 3, Stripe |
+| [PSystems](https://github.com/aidarmrzk/case-studies/tree/main/psystems) | B2B platform (BMS) | Frontend developer | Vue 3, Nuxt, TypeScript, Pinia, Tailwind |
 
 ## What each case includes
 
@@ -34,7 +34,7 @@ These are simplified, sanitized illustrations. They are not production code and 
 
 ## A note on code
 
-Client and partner code is private. Screenshots are taken from public product pages or shared with permission. If you want to discuss implementation details, I am happy to walk through the architecture and trade-offs.
+Client and partner code is private. Screenshots are taken from public product pages; no client or partner code is included. If you want to discuss implementation details, I am happy to walk through the architecture and trade-offs.
 
 ## Links
 

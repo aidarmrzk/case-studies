@@ -58,7 +58,7 @@ Nuxt · TypeScript · OpenAI · RAG · Qdrant · PostgreSQL · payments · Teleg
 
 ## Code
 
-Own product; the code is private. This case shows the architecture and public screenshots. See [code samples](../samples/) for simplified, sanitized examples.
+Own product; the code is private. This case shows the architecture and public screenshots. See [code samples](https://github.com/aidarmrzk/case-studies/tree/main/samples) for simplified, sanitized examples.
 
 ## Links
 

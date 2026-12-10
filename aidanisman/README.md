@@ -58,7 +58,7 @@ Nuxt 4 · Vue 3 · TypeScript · Nitro · PostgreSQL · Drizzle · Qdrant · Ope
 
 ## Code
 
-Partner product; the code is private (NDA). This case shows the architecture and public screenshots. See [code samples](../samples/) for simplified, sanitized examples.
+Partner product; the code is private (NDA). This case shows the architecture and public screenshots. See [code samples](https://github.com/aidarmrzk/case-studies/tree/main/samples) for simplified, sanitized examples.
 
 ## Links
 
