@@ -1,6 +1,6 @@
 # Wellkauf — international e-commerce
 
-**Client work · frontend developer · live at [wellkauf.com](https://wellkauf.com/)**
+**Client work · frontend developer · [case study on aidarmrzk.ru](https://aidarmrzk.ru/cases/wellkauf-commerce)**
 
 ![Wellkauf](images/wellkauf.jpg)
 
@@ -56,5 +56,5 @@ Client work; the code is private. This case shows public product information and
 
 ## Links
 
-- Live: [wellkauf.com](https://wellkauf.com/)
+- Case study: [aidarmrzk.ru/cases/wellkauf-commerce](https://aidarmrzk.ru/cases/wellkauf-commerce)
 - Portfolio: [aidarmrzk.ru](https://aidarmrzk.ru)
